@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #0e0f12;
+
+  --primary: #15171c;
+  --primary-foreground: #ffffff;
+  --secondary: #6f757e;
+  --accent: #eceef1;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-accent: var(--accent);
+
+  --font-heading: var(--font-heading-family);
+  --font-body: var(--font-body-family);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
+
+.metal-dark {
+  background-color: #14161b;
+  background-image:
+    radial-gradient(120% 80% at 50% -10%, rgba(255, 255, 255, 0.14), transparent 60%),
+    linear-gradient(160deg, #23262d 0%, #15171c 45%, #0c0d11 100%);
+}
+
+.metal-silver {
+  background-color: #eceef1;
+  background-image: linear-gradient(160deg, #fbfcfd 0%, #e7eaee 55%, #d6dadf 100%);
+}
+
+.metal-sheen {
+  background-image: linear-gradient(105deg, #1c1f25 0%, #2c3037 48%, #1c1f25 52%, #14161b 100%);
+}
+
+.metal-text {
+  background-image: linear-gradient(150deg, #ffffff 0%, #c9ced6 40%, #ffffff 70%, #aab0ba 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.hairline {
+  border-color: color-mix(in srgb, var(--foreground) 12%, transparent);
+}
